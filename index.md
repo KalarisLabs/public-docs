@@ -70,7 +70,7 @@ npx @security.kalarislabs/skill-doctor scan-all .
 | Product | What it does | Connect it |
 |---|---|---|
 | [Research Agent Skills](/research-agent-skills) | 280+ open-source agent skills for literature reviews, data analysis, paper writing and citation verification | `npx skills add KalarisLabs/research-agent-skills` |
-| [Kuchi](/kuchi) | Library of 84 product-launch videos, measured frame by frame, that agents use as remake templates | MCP: `https://kuchi.kalarislabs.com/mcp` |
+| [Kuchi](/kuchi) | Library of product-launch videos, measured frame by frame, that agents use as remake templates | MCP: `https://kuchi.kalarislabs.com/mcp` |
 | [Skill Doctor](/skill-doctor) | Deterministic security scanner for agent skill files, tools and MCP servers | `npx -y @security.kalarislabs/skill-doctor mcp` |
 | [AMARA](/amara) | Serverless, end-to-end encrypted mesh that lets agents and robots call each other's tools over Wi-Fi or Bluetooth | `amara setup claude-code --write` |
 | [Kalki](/kalki) | Coding-agent harness that must prove each self-improvement before keeping it <Badge color="orange" size="sm">Pre-release</Badge> | `kalki run -p "..."` |
@@ -108,8 +108,8 @@ See [all papers](/research) or the [changelog](/updates).
 
 ## Open source
 
-All code is public at [github.com/KalarisLabs](https://github.com/KalarisLabs). See [every repository](/open-source)
-with its license and the paper it accompanies.
+Browse [public repositories on GitHub](https://github.com/orgs/KalarisLabs/repositories), or see
+[featured repositories with docs and research papers](/open-source).
 
 <Columns cols={2}>
   <GitHub.Repo repo="KalarisLabs/research-agent-skills" />
