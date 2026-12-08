@@ -1,7 +1,7 @@
 ---
 title: "Use Kalaris Labs docs and tools from an AI agent"
 sidebarTitle: "Agent access"
-description: "Connect Claude, ChatGPT, Codex, Cursor or any MCP client to Kalaris Labs: the docs MCP server, llms.txt, skill.md, Markdown pages and the MCP servers for Kuchi, Skill Doctor and AMARA."
+description: "Connect Claude, ChatGPT, Codex, Cursor or any MCP client to Kalaris Labs: the docs MCP server, llms.txt, agent skills, Markdown pages and the MCP servers for Kuchi, Skill Doctor and AMARA."
 keywords: ["MCP server", "Model Context Protocol", "llms.txt", "skill.md", "AI agent documentation", "Claude Code", "Cursor", "Codex"]
 ---
 
@@ -15,10 +15,11 @@ server.** Pick the endpoint that matches what your agent needs.
 | Docs MCP server | Search and read these docs from an MCP client | `https://docs.kalarislabs.com/mcp` |
 | `llms.txt` | Get an index of every page with descriptions | [docs.kalarislabs.com/llms.txt](https://docs.kalarislabs.com/llms.txt) |
 | `llms-full.txt` | Load the whole site as one Markdown file | [docs.kalarislabs.com/llms-full.txt](https://docs.kalarislabs.com/llms-full.txt) |
-| `skill.md` | Load a capability summary of our products as an agent skill | [docs.kalarislabs.com/skill.md](https://docs.kalarislabs.com/skill.md) |
+| Agent skills index (JSON) | Discover published skills and their files | [Skills index](https://docs.kalarislabs.com/.well-known/skills/index.json) |
+| Agent skill files (Markdown) | Read a product’s skill directly | [Research Agent Skills](https://docs.kalarislabs.com/.well-known/skills/research-agent-skills/SKILL.md) · [Skill Doctor](https://docs.kalarislabs.com/.well-known/skills/skill-doctor/SKILL.md) |
 | Markdown pages | Read any single page as Markdown | Append `.md` to a page URL, for example [/research.md](https://docs.kalarislabs.com/research.md) |
 
-Mintlify hosts these endpoints and regenerates them when the docs change. `skill.md` can take up to 24 hours to update.
+Mintlify hosts these endpoints. The `/skill.md` shortcut redirects to the JSON skills index; use the links above for the individual Markdown files.
 The menu at the top of each page can also copy the page as Markdown, open it in ChatGPT, Claude or Perplexity, or install
 the docs MCP server in Cursor or VS Code.
 
