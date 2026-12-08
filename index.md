@@ -32,7 +32,7 @@ Windsurf, and every page is also served as Markdown so an agent can read it dire
     PrincipalBench v2, HiddenLaw and the evaluation rules we hold our own claims to.
   </Card>
   <Card title="For AI agents" icon="bot" href="/agents">
-    MCP servers, llms.txt, skill.md and copy-paste setup for Claude, Codex, Cursor and others.
+    MCP servers, llms.txt, the skills index and copy-paste setup for Claude, Codex, Cursor and others.
   </Card>
 </Columns>
 

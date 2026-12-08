@@ -421,8 +421,8 @@
             "href": "https://docs.kalarislabs.com/llms.txt"
           },
           {
-            "label": "skill.md",
-            "href": "https://docs.kalarislabs.com/skill.md"
+            "label": "Skills index",
+            "href": "https://docs.kalarislabs.com/.well-known/skills/index.json"
           }
         ]
       },
