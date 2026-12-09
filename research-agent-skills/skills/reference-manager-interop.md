@@ -36,6 +36,7 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 
 - [`apa7`](/research-agent-skills/skills/apa7)
 - [`bibtex-hygiene`](/research-agent-skills/skills/bibtex-hygiene)
+- [`fulltext-acquisition`](/research-agent-skills/skills/fulltext-acquisition)
 - [`pyzotero`](/research-agent-skills/skills/pyzotero)
 - [`citation-management`](/research-agent-skills/skills/citation-management)
 - [`citation-verification`](/research-agent-skills/skills/citation-verification)

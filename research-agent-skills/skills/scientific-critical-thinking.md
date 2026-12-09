@@ -39,8 +39,8 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 - [`bgpt-paper-search`](/research-agent-skills/skills/bgpt-paper-search)
 - [`rebuttal-and-response-to-reviewers`](/research-agent-skills/skills/rebuttal-and-response-to-reviewers)
 - [`citation-verification`](/research-agent-skills/skills/citation-verification)
+- [`paper-corpus-rag`](/research-agent-skills/skills/paper-corpus-rag)
 - [`peer-review`](/research-agent-skills/skills/peer-review)
-- [`systematic-review-prisma`](/research-agent-skills/skills/systematic-review-prisma)
 - [`unslop-academic-writing`](/research-agent-skills/skills/unslop-academic-writing)
 - [Write a research paper with AI](/research-agent-skills/guides/write-a-research-paper)
 

@@ -182,7 +182,8 @@
               "research-agent-skills/guides/write-a-research-paper",
               "research-agent-skills/guides/thesis-and-dissertation",
               "research-agent-skills/guides/no-slop-academic-writing",
-              "research-agent-skills/guides/systematic-review"
+              "research-agent-skills/guides/systematic-review",
+              "research-agent-skills/guides/case-study-fly-brain"
             ]
           },
           {
@@ -210,6 +211,7 @@
               "research-agent-skills/reference/architecture",
               "research-agent-skills/reference/benchmarks",
               "research-agent-skills/reference/security",
+              "research-agent-skills/reference/assurance-case",
               "research-agent-skills/reference/how-to-contribute",
               "research-agent-skills/faq"
             ]

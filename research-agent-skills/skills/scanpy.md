@@ -36,6 +36,7 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 
 ## Related
 
+- [`cellxgene-census`](/research-agent-skills/skills/cellxgene-census)
 - [`scvi-tools`](/research-agent-skills/skills/scvi-tools)
 - [Skills for biology and bioinformatics](/research-agent-skills/fields/biology)
 

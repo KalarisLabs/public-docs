@@ -42,8 +42,8 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 - [`paper-lookup`](/research-agent-skills/skills/paper-lookup)
 - [`systematic-review-prisma`](/research-agent-skills/skills/systematic-review-prisma)
 - [`markdown-mermaid-writing`](/research-agent-skills/skills/markdown-mermaid-writing)
+- [`paper-card`](/research-agent-skills/skills/paper-card)
 - [`paper-corpus-rag`](/research-agent-skills/skills/paper-corpus-rag)
-- [`parallel-web`](/research-agent-skills/skills/parallel-web)
 - [Write a research paper with AI](/research-agent-skills/guides/write-a-research-paper)
 
 ## Full playbook
