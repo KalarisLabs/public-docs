@@ -8,6 +8,12 @@ og:type: "article"
 
 Bujji scores a fixed set of choices and returns one probability per choice in a single forward pass. It is post-trained from Gemma 4 26B-A4B IT. Use it to score options your application supplies, such as whether to call a tool or wait. Bujji does not execute tools or generate a new option.
 
+<Frame>
+  ![Original Kalaris Labs cover for Bujji, the decision model](/images/bujji/project-cover.jpg)
+</Frame>
+
+[Jump to the benchmarks](#read-the-benchmark-results) · [Download the preprint](https://kalarislabs.com/papers/bujji-calibrated-system-1-decision-model.pdf)
+
 <Columns cols={2}>
   <Card title="Model weights" icon="boxes" href="https://huggingface.co/Kalarislabs/Bujji">
     Start with the Hugging Face model card for checkpoints, terms and limitations.
@@ -16,6 +22,28 @@ Bujji scores a fixed set of choices and returns one probability per choice in a 
     Read the methods, original benchmark figures and the full paper on the research site.
   </Card>
 </Columns>
+
+## How Bujji makes a decision
+
+<Frame caption="Figure 1. Bujji scores only the options you provide. Your application decides what to accept or escalate.">
+  ![A numbered-choice prompt becomes option probabilities after one forward pass.](/images/bujji/decision-readout.png)
+</Frame>
+
+[Open figure in the preprint](https://kalarislabs.com/papers/bujji-calibrated-system-1-decision-model.pdf#page=2)
+
+### Architecture and post-training
+
+<Frame caption="Figure 2. LoRA updates attention and routed-expert projections. Bujji keeps the original language-model head.">
+  ![Gemma 4 decoder showing LoRA adapters on attention and routed expert projections.](/images/bujji/gemma-lora-architecture.png)
+</Frame>
+
+[Open figure in the preprint](https://kalarislabs.com/papers/bujji-calibrated-system-1-decision-model.pdf#page=4)
+
+<Frame caption="Figure 3. Post-training pipeline, from data checks to the three weight exports.">
+  ![Pipeline from overlap checks through supervised LoRA, offline GRPO, calibration and checkpoint export.](/images/bujji/post-training-pipeline.png)
+</Frame>
+
+[Open figure in the preprint](https://kalarislabs.com/papers/bujji-calibrated-system-1-decision-model.pdf#page=5)
 
 ## Choose a checkpoint
 
@@ -34,6 +62,52 @@ On the lab's 2,260-item internal evaluation, the FP8 export reached **78.5%** Wh
 <Note>
   These are lab-reported preprint results, not independently reproduced numbers or public leaderboard scores. Choose any confidence threshold using representative held-out data.
 </Note>
+
+<Frame caption="Figure 4. Selected results from the same 2,260-item internal benchmark. The three bars compare releases, not models on a public leaderboard.">
+  ![Internal benchmark bars compare FP8, BF16 and NVFP4 on five selected outcomes.](/images/bujji/twelve-suite-benchmarks.png)
+</Frame>
+
+[Open figure in the preprint](https://kalarislabs.com/papers/bujji-calibrated-system-1-decision-model.pdf#page=8)
+
+<Frame caption="Figure 6. The 22.25 ms median is for online FP8 quantization of BF16, not the downloadable MXFP8 export. NVFP4 latency was not measured.">
+  ![Panels show option-order flips, calibration error and single-request servicing latency.](/images/bujji/consistency-calibration-latency.png)
+</Frame>
+
+[Open figure in the preprint](https://kalarislabs.com/papers/bujji-calibrated-system-1-decision-model.pdf#page=11)
+
+### Comparisons that use different protocols
+
+These original figures give context, not head-to-head rankings. Expand a figure to see its source measurements and caveats.
+
+<AccordionGroup>
+  <Accordion title="Decision Index context (Figure 5)">
+
+<Frame caption="Figure 5. Only compare Bujji BF16 with the starting checkpoint on the lab's 1,886 items. The other bars do not establish Bujji's leaderboard rank.">
+  ![Chart places Bujji's own three-seed results beside separately published Decision Index scores, using different test sets.](/images/bujji/decision-index-context.png)
+</Frame>
+
+[Open figure in the preprint](https://kalarislabs.com/papers/bujji-calibrated-system-1-decision-model.pdf#page=10)
+
+  </Accordion>
+  <Accordion title="Sarvam Prism deployment context (Figure 7)">
+
+<Frame caption="Figure 7. Bujji and Sarvam report latency from different GPUs. This is deployment context, not a like-for-like speed test.">
+  ![Disk footprint and median request latency for Bujji and Sarvam Prism, measured on different GPUs.](/images/bujji/sarvam-prism-context.png)
+</Frame>
+
+[Open figure in the preprint](https://kalarislabs.com/papers/bujji-calibrated-system-1-decision-model.pdf#page=13)
+
+  </Accordion>
+  <Accordion title="DecideBench context (Figure 8)">
+
+<Frame caption="Figure 8. The paper's 258-item Bujji run differs from the 450-item leaderboard. Do not interpret the position in this chart as a rank.">
+  ![Bujji decision accuracy from 258 items alongside public DecideBench scores on 450 items.](/images/bujji/decidebench-context.png)
+</Frame>
+
+[Open figure in the preprint](https://kalarislabs.com/papers/bujji-calibrated-system-1-decision-model.pdf#page=14)
+
+  </Accordion>
+</AccordionGroup>
 
 ## Cite the preprint
 
