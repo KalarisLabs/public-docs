@@ -5,8 +5,9 @@ description: "Add the Kuchi MCP server at https://kuchi.kalarislabs.com/mcp to C
 keywords: ["Kuchi MCP setup", "Claude custom connector", "Claude Code plugin", "ChatGPT MCP", "Codex MCP", "Cursor MCP", "Gemini CLI MCP"]
 ---
 
-**The Kuchi MCP server is `https://kuchi.kalarislabs.com/mcp`.** It uses Streamable HTTP, is read-only, and needs no
-sign-in or token. Add it as a remote MCP server in your client.
+**The Kuchi MCP server is `https://kuchi.kalarislabs.com/mcp`.** It uses Streamable HTTP and needs no sign-in or token. Add it as a remote MCP server in your client.
+
+Catalog and workflow tools are read-only. The `kuchi_send_feedback` tool submits data. Use it only when you intend to send feedback.
 
 | Client | Setup |
 |---|---|
@@ -45,7 +46,7 @@ Copy [`SKILL.md`](https://kuchi.kalarislabs.com/agent/SKILL.md) into your agent'
 
 ## Verify the connection
 
-Ask your agent to list Kuchi's tools. You should see `kuchi_get_workflow`, `kuchi_suggest_templates` and eight others.
+Ask your agent to list Kuchi's tools. Check that it can see `kuchi_get_workflow` and `kuchi_suggest_templates`.
 See [MCP tools](/kuchi/tools).
 
 New videos reach connected agents within a minute, with no reinstall.

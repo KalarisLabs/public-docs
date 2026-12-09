@@ -1,0 +1,42 @@
+---
+title: "Bujji: a calibrated System 1 decision model"
+sidebarTitle: "Bujji"
+description: "Find Bujji's open weights, preprint and benchmarks. Compare BF16, MXFP8 and NVFP4 and see what the internal evaluations measure."
+keywords: ["Bujji", "decision model", "tool routing", "model calibration", "When2Call"]
+og:type: "article"
+---
+
+Bujji scores a fixed set of choices and returns one probability per choice in a single forward pass. It is post-trained from Gemma 4 26B-A4B IT. Use it to score options your application supplies, such as whether to call a tool or wait. Bujji does not execute tools or generate a new option.
+
+<Columns cols={2}>
+  <Card title="Model weights" icon="boxes" href="https://huggingface.co/Kalarislabs/Bujji">
+    Start with the Hugging Face model card for checkpoints, terms and limitations.
+  </Card>
+  <Card title="Preprint and figures" icon="file-text" href="https://kalarislabs.com/research/bujji-calibrated-system-1-decision-model">
+    Read the methods, original benchmark figures and the full paper on the research site.
+  </Card>
+</Columns>
+
+## Choose a checkpoint
+
+| Checkpoint | When to consider it |
+| --- | --- |
+| BF16 | Reference checkpoint for comparisons and reproducibility. |
+| MXFP8 | Smaller weights-only export. Confirm compatibility with your runtime before deploying. |
+| NVFP4 | Smallest of the three weights-only exports. Check accuracy and latency on your own workload. |
+
+The paper's FP8 serving measurement used online quantization of the BF16 checkpoint. It is not a latency measurement of the downloadable MXFP8 weights.
+
+## Read the benchmark results
+
+On the lab's 2,260-item internal evaluation, the FP8 export reached **78.5%** When2Call accuracy versus **41.5%** for untuned Gemma 4. Expected calibration error was **0.0827** versus **0.2061**. On a separate three-seed evaluation, the BF16 release scored **85.14** on the lab's Decision Index proxy versus **86.96** for the starting checkpoint.
+
+<Note>
+  These are lab-reported preprint results, not independently reproduced numbers or public leaderboard scores. Choose any confidence threshold using representative held-out data.
+</Note>
+
+## Cite the preprint
+
+- Archive: [10.5281/zenodo.24936185](https://doi.org/10.5281/zenodo.24936185), published December 7, 2026.
+- Full text: [Download the 21-page PDF](https://kalarislabs.com/papers/bujji-calibrated-system-1-decision-model.pdf).
+- Evaluation data and checkpoint notes: [Bujji research page](https://kalarislabs.com/research/bujji-calibrated-system-1-decision-model).

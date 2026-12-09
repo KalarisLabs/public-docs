@@ -115,6 +115,7 @@
             "group": "Evaluation and scientific discovery",
             "pages": [
               "research/papers/inventing-the-variable",
+              "research/papers/bujji",
               "research/papers/principalbench-v2",
               "research/papers/vericlust"
             ]
@@ -417,8 +418,8 @@
             "href": "/agents/mcp-servers"
           },
           {
-            "label": "llms.txt",
-            "href": "https://docs.kalarislabs.com/llms.txt"
+            "label": "Full docs for agents",
+            "href": "https://docs.kalarislabs.com/llms-full.txt"
           },
           {
             "label": "Skills index",
