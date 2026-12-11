@@ -59,7 +59,8 @@ option.
 
 | URL | Contents |
 |---|---|
-| [`/llms.txt`](https://docs.kalarislabs.com/llms.txt) | Research Agent Skills catalog |
+| [`/llms.txt`](https://docs.kalarislabs.com/llms.txt) | Site-wide starting points for projects, papers, and benchmarks |
+| [Research Agent Skills catalog](/research-agent-skills/skills) | Browse individual research skills |
 | [`/llms-full.txt`](https://docs.kalarislabs.com/llms-full.txt) | Full docs collection in one Markdown file |
 | Any page URL plus `.md` | That page as Markdown, for example [`/skill-doctor.md`](https://docs.kalarislabs.com/skill-doctor.md) |
 
