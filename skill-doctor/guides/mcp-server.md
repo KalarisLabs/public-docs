@@ -1,7 +1,7 @@
 ---
 title: "Use Skill Doctor as an MCP server in your AI agent"
 sidebarTitle: "Add to your agent"
-description: "Register Skill Doctor as a Model Context Protocol server in Claude Code, Claude Desktop, Cursor or Windsurf so your agent audits skills and tools before it loads or edits them."
+description: "Register Skill Doctor as an MCP server in Claude Code, Claude Desktop, Cursor or Windsurf so your agent scans a skill before it loads, runs or modifies it."
 ---
 
 Run as an MCP server, Skill Doctor lets your agent scan a skill before it loads, runs or modifies it.
