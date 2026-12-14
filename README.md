@@ -21,6 +21,13 @@ these settings and other products are kept. Icons use the Lucide library.
 Logos and the favicon come from the Kalaris Labs brand kit (https://kalarislabs.com/brand): the black
 wordmark for light mode (`logo/light.png`) and the white wordmark for dark mode (`logo/dark.png`).
 
+## Website blog and research catalogs
+
+`python3 scripts/sync_website_catalog.py` refreshes the blog index and the website-notes
+section of the research index from the public website RSS and sitemap. The full articles and
+current covers stay on the website. The research evidence tables and paper guides remain
+in this repository. Use `--check` to verify the generated pages without changing them.
+
 ## Working with agents
 
 - `AGENTS.md` (also loaded by `CLAUDE.md`) explains the repository layout and checks for coding agents.

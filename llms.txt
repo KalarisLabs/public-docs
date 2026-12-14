@@ -9,6 +9,7 @@ Use a focused page for a specific question. For Markdown, append `.md` to a docu
 - [Documentation home](https://docs.kalarislabs.com/): Project guides, research, and benchmarks.
 - [Use with AI](https://docs.kalarislabs.com/ai-tools): Connect the docs MCP server or load individual Markdown pages.
 - [Project MCP servers](https://docs.kalarislabs.com/agents/mcp-servers): Choose the right project endpoint; the docs MCP is separate.
+- [Blog catalog](https://docs.kalarislabs.com/blog): Browse articles and follow their canonical website links.
 - [Release notes](https://docs.kalarislabs.com/updates): Published project and documentation changes.
 
 ## Project guides
