@@ -20,19 +20,17 @@ they stand on: harnesses, protocols, markets and mandates, simulations, and eval
 
 > The rules have to exist before the actors do. [Read about the lab](/lab/about) or the [FAQ](/lab/faq).
 
-This site holds our published research, our benchmarks and evaluation methods, and the documentation for every
-open-source tool we ship. Every project works with Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, OpenCode and
-Windsurf, and every page is also served as Markdown so an agent can read it directly.
+This site covers our research, evaluation methods and public tools. Client compatibility varies by project. See [agent access](/agents) for connection guides and [research](/research#model-artifacts) for public model artifacts. Individual pages are also available as Markdown.
 
 <Columns cols={3}>
   <Card title="Research papers" icon="file-text" href="/research">
-    17 preprints on self-improving agents, agent economies, evaluation, inference and neuroscience.
+    Open-access papers on self-improving agents, agent economies, evaluation, inference and neuroscience.
   </Card>
   <Card title="Benchmarks and evals" icon="chart-column" href="/benchmarks">
     PrincipalBench v2, HiddenLaw and the evaluation rules we hold our own claims to.
   </Card>
   <Card title="For AI agents" icon="bot" href="/agents">
-    MCP servers, llms.txt, skill.md and copy-paste setup for Claude, Codex, Cursor and others.
+    MCP servers, llms.txt, the skills index and copy-paste setup for Claude, Codex, Cursor and others.
   </Card>
 </Columns>
 
@@ -44,7 +42,7 @@ approval, and checks the result.
 <CodeGroup>
 ```markdown setup-prompt.md
 You are setting up Kalaris Labs tools in this project. Docs: https://docs.kalarislabs.com
-Full page index for agents: https://docs.kalarislabs.com/llms.txt
+Docs in Markdown: https://docs.kalarislabs.com/llms-full.txt
 
 Step 1: Read this repository and tell me what it contains (papers, data analysis, agent skills, other).
 Step 2: Recommend one or both of these, with one line on why for this repo:
@@ -70,7 +68,7 @@ npx @security.kalarislabs/skill-doctor scan-all .
 | Product | What it does | Connect it |
 |---|---|---|
 | [Research Agent Skills](/research-agent-skills) | 280+ open-source agent skills for literature reviews, data analysis, paper writing and citation verification | `npx skills add KalarisLabs/research-agent-skills` |
-| [Kuchi](/kuchi) | Library of 84 product-launch videos, measured frame by frame, that agents use as remake templates | MCP: `https://kuchi.kalarislabs.com/mcp` |
+| [Kuchi](/kuchi) | Library of product-launch videos, measured frame by frame, that agents use as remake templates | MCP: `https://kuchi.kalarislabs.com/mcp` |
 | [Skill Doctor](/skill-doctor) | Deterministic security scanner for agent skill files, tools and MCP servers | `npx -y @security.kalarislabs/skill-doctor mcp` |
 | [AMARA](/amara) | Serverless, end-to-end encrypted mesh that lets agents and robots call each other's tools over Wi-Fi or Bluetooth | `amara setup claude-code --write` |
 | [Kalki](/kalki) | Coding-agent harness that must prove each self-improvement before keeping it <Badge color="orange" size="sm">Pre-release</Badge> | `kalki run -p "..."` |
@@ -82,6 +80,7 @@ Every paper page states its evidence level. Check it before you cite a result.
 
 | Paper | Area | Evidence |
 |---|---|---|
+| [Bujji](/research/papers/bujji) | Decision models and calibration | <Badge color="green" icon="flask-conical">Experiment</Badge> Internal evaluation |
 | [PrincipalBench v2](/research/papers/principalbench-v2) | Benchmark validity | <Badge color="green" icon="flask-conical">Experiment</Badge> v1 rankings withdrawn |
 | [Agent Kalki](/research/papers/agent-kalki) | Self-improving agents | <Badge color="yellow" icon="wrench">Partial implementation</Badge> |
 | [Viveka](/research/papers/viveka) | Self-improving agents | <Badge color="blue" icon="cpu">Simulation</Badge> |
@@ -108,8 +107,8 @@ See [all papers](/research) or the [changelog](/updates).
 
 ## Open source
 
-All code is public at [github.com/KalarisLabs](https://github.com/KalarisLabs). See [every repository](/open-source)
-with its license and the paper it accompanies.
+Browse [public repositories on GitHub](https://github.com/orgs/KalarisLabs/repositories), or see
+[featured repositories with docs and research papers](/open-source).
 
 <Columns cols={2}>
   <GitHub.Repo repo="KalarisLabs/research-agent-skills" />

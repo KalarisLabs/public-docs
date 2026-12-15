@@ -115,6 +115,7 @@
             "group": "Evaluation and scientific discovery",
             "pages": [
               "research/papers/inventing-the-variable",
+              "research/papers/bujji",
               "research/papers/principalbench-v2",
               "research/papers/vericlust"
             ]
@@ -181,7 +182,8 @@
               "research-agent-skills/guides/write-a-research-paper",
               "research-agent-skills/guides/thesis-and-dissertation",
               "research-agent-skills/guides/no-slop-academic-writing",
-              "research-agent-skills/guides/systematic-review"
+              "research-agent-skills/guides/systematic-review",
+              "research-agent-skills/guides/case-study-fly-brain"
             ]
           },
           {
@@ -209,6 +211,7 @@
               "research-agent-skills/reference/architecture",
               "research-agent-skills/reference/benchmarks",
               "research-agent-skills/reference/security",
+              "research-agent-skills/reference/assurance-case",
               "research-agent-skills/reference/how-to-contribute",
               "research-agent-skills/faq"
             ]
@@ -417,12 +420,12 @@
             "href": "/agents/mcp-servers"
           },
           {
-            "label": "llms.txt",
-            "href": "https://docs.kalarislabs.com/llms.txt"
+            "label": "Full docs for agents",
+            "href": "https://docs.kalarislabs.com/llms-full.txt"
           },
           {
-            "label": "skill.md",
-            "href": "https://docs.kalarislabs.com/skill.md"
+            "label": "Skills index",
+            "href": "https://docs.kalarislabs.com/.well-known/skills/index.json"
           }
         ]
       },

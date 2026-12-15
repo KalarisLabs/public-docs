@@ -39,7 +39,6 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 - [`autogpt-agents`](/research-agent-skills/skills/autogpt-agents)
 - [`brainstorming-research-ideas`](/research-agent-skills/skills/brainstorming-research-ideas)
 - [`creative-thinking-for-research`](/research-agent-skills/skills/creative-thinking-for-research)
-- [`research-skill-creator`](/research-agent-skills/skills/research-skill-creator)
 
 ## Full playbook
 

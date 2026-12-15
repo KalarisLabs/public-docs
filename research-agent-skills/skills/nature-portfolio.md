@@ -41,6 +41,7 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 - [`scientific-visualization`](/research-agent-skills/skills/scientific-visualization)
 - [`statistical-analysis`](/research-agent-skills/skills/statistical-analysis)
 - [`venue-templates`](/research-agent-skills/skills/venue-templates)
+- [`scientific-writing`](/research-agent-skills/skills/scientific-writing)
 - [Write a research paper with AI](/research-agent-skills/guides/write-a-research-paper)
 
 ## Full playbook

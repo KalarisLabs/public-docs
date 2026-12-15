@@ -39,6 +39,7 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 - [`anndata`](/research-agent-skills/skills/anndata)
 - [`arboreto`](/research-agent-skills/skills/arboreto)
 - [`scvi-tools`](/research-agent-skills/skills/scvi-tools)
+- [`scanpy`](/research-agent-skills/skills/scanpy)
 
 ## Full playbook
 
