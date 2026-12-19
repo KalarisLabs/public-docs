@@ -1,7 +1,7 @@
 ---
 title: "Use Kalaris Labs docs with AI agents"
 sidebarTitle: "Use with AI"
-description: "Give your AI agent the Kalaris Labs documentation as context: install skills from this site, connect the docs MCP server, read llms.txt, or open any page in Claude, ChatGPT or Cursor."
+description: "Give your AI agent the Kalaris Labs docs as context: install skills from this site, connect the docs MCP server, read llms.txt, or open pages in Claude."
 ---
 
 This site is built to be read by agents as well as people. Pick the method that fits your tool.
