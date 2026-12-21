@@ -1,11 +1,12 @@
 ---
 title: "Kuchi MCP tools, prompts and resources reference"
 sidebarTitle: "MCP tools"
-description: "Reference for the Kuchi MCP server: kuchi_suggest_templates, kuchi_get_breakdown, kuchi_plan_remake, kuchi_check_remake and the other tools, plus its prompts and resources."
+description: "Reference for the Kuchi MCP server: kuchi_suggest_templates, kuchi_get_breakdown, kuchi_plan_remake, kuchi_check_remake, the component and skill tools, plus its prompts and resources."
 keywords: ["Kuchi MCP tools", "kuchi_plan_remake", "kuchi_get_breakdown", "kuchi_suggest_templates", "MCP tool reference", "video breakdown API"]
 ---
 
-**Kuchi exposes ten tools, two prompts and two resources.** Every catalog tool is read-only. `kuchi_send_feedback` is
+**Kuchi exposes 18 tools, two prompts, and resources for its workflow, videos, breakdowns, components and skills.**
+Every catalog tool is read-only. `kuchi_send_feedback` is
 the only tool that records what the agent sends.
 
 ## Tools
@@ -20,6 +21,13 @@ the only tool that records what the agent sends.
 | `kuchi_get_breakdown` | Returns the frame-by-frame measurement of one video: every shot with exact start and end, entrance, motion, colors, and its position on the storyboard sheets. Sets the analysis task for the agent. |
 | `kuchi_plan_remake` | Takes the user's product details and assets and the agent's `shot_analysis`. Returns what to borrow, a blueprint that re-times every shot to the target length on whole frames (`start_frame`, `end_frame` at the chosen `fps`), the rules, and `missing_inputs` to ask the user for. |
 | `kuchi_check_remake` | Takes the agent's shot list before delivery. Flags reused brand words, assets taken from the reference, invented logos or UI, placeholders and gaps. With `reference_shot` set, measures each shot's length and entrance against the reference and returns `compare_frames`. |
+| `kuchi_list_components` | Lists Kuchi's copy-paste Remotion and HTML video components (kinetic type, captions, UI screens, cursors, logos, scenes, transitions) with install commands. Filter by keywords, category, source, license, framework or `editor_compatible`. |
+| `kuchi_get_component` | Returns one component by name: description, dependencies, shadcn install command, usage notes and the full source of its files. |
+| `kuchi_preview_component` | Shows a component preview in clients that support MCP Apps, with source details and an editor link where supported. |
+| `kuchi_preview_video` | Shows a reference launch video in an MCP App, or returns its watch link. |
+| `kuchi_create_editor_project` | Builds a project file from supported components that you import in the [Kuchi editor](https://kuchi.kalarislabs.com/editor). Uploaded media stays in the browser. |
+| `kuchi_list_skills` | Browses reviewed Kuchi and upstream video, design and frontend skills, with install commands. Reading a skill does not install or activate it. |
+| `kuchi_get_skill` | Returns one skill's Markdown, file by file, for Kuchi's build skills and the upstream skills `kuchi_list_skills` lists. |
 | `kuchi_send_feedback` | Reports a failure, a confusing result or a missing capability to Kuchi's maintainers. |
 | `search`, `fetch` | The two tools ChatGPT connectors and deep research look for, over the same catalog. |
 
@@ -39,7 +47,11 @@ In Claude, these appear in the prompt menu.
 | Resource | Contents |
 |---|---|
 | `kuchi://workflow` | The full remake workflow |
-| `skill://kuchi/SKILL.md` | The Kuchi skill |
+| `kuchi://videos/{id}` | One reference video, as `kuchi_get_video` returns it |
+| `kuchi://breakdowns/{id}` | One video's shot-by-shot breakdown, as `kuchi_get_breakdown` returns it |
+| `kuchi://components/{name}` | One video component: framework, dependencies and install command |
+| `skill://<name>/SKILL.md` | A Kuchi or upstream skill, such as `skill://kuchi/SKILL.md` |
+| `ui://kuchi/preview.html` | The sandboxed player the preview tools render in MCP Apps clients |
 
 ## HTTP endpoints without MCP
 
