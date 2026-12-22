@@ -12,7 +12,7 @@ keywords: ["citations", "hallucination", "DOI", "Crossref", "DataCite", "OpenAle
 
 ## When to use it
 
-Verify that every reference in a manuscript really exists and matches its metadata, catching hallucinated, corrupted, mismatched or retracted citations before submission. Use when checking a .bib file or reference list, after an AI assistant drafted citations, when a DOI may point to the wrong paper, when a paper may have been retracted, when a dataset or software DOI (Zenodo, DataCite) will not resolve, when adding missing DOIs, marking unverifiable references, checking whether one DOI is real, or before camera-ready. Queries Crossref, DataCite, OpenAlex and arXiv and flags Retraction Watch notices; zero dependencies.
+Verify that every reference in a manuscript really exists and matches its metadata, catching hallucinated, corrupted, mismatched or retracted citations before submission. Use when checking a .bib file or reference list, after an AI assistant drafted citations, when a DOI may point to the wrong paper, when a paper may have been retracted, when a dataset or software DOI (Zenodo, DataCite) will not resolve, when adding missing DOIs, marking unverifiable references, checking whether one DOI is real, or before camera-ready. Also resolves PubMed IDs and arXiv IDs and writes a pass/fail gate file other skills can require. Queries Crossref, DataCite, OpenAlex, PubMed and arXiv and flags Retraction Watch notices; zero dependencies. Not for formatting a .bib (use bibtex-hygiene) or finding new papers (use paper-lookup).
 
 ## Example requests
 
@@ -41,9 +41,9 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 - [`bibtex-hygiene`](/research-agent-skills/skills/bibtex-hygiene)
 - [`citation-management`](/research-agent-skills/skills/citation-management)
 - [`literature-review`](/research-agent-skills/skills/literature-review)
-- [`dhdna-profiler`](/research-agent-skills/skills/dhdna-profiler)
+- [`data-and-software-papers`](/research-agent-skills/skills/data-and-software-papers)
+- [`fellowship-applications`](/research-agent-skills/skills/fellowship-applications)
 - [`firecrawl-research-index`](/research-agent-skills/skills/firecrawl-research-index)
-- [`fulltext-acquisition`](/research-agent-skills/skills/fulltext-acquisition)
 - [Write a research paper with AI](/research-agent-skills/guides/write-a-research-paper)
 
 ## Full playbook

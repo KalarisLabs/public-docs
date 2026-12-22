@@ -36,11 +36,14 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 
 ## Related
 
+- [`citation-management`](/research-agent-skills/skills/citation-management)
 - [`firecrawl-research-index`](/research-agent-skills/skills/firecrawl-research-index)
 - [`fulltext-acquisition`](/research-agent-skills/skills/fulltext-acquisition)
 - [`literature-review`](/research-agent-skills/skills/literature-review)
+- [`ml-paper-writing`](/research-agent-skills/skills/ml-paper-writing)
 - [`paper-corpus-rag`](/research-agent-skills/skills/paper-corpus-rag)
-- [`citation-management`](/research-agent-skills/skills/citation-management)
+- [`citation-verification`](/research-agent-skills/skills/citation-verification)
+- [`perspective-and-commentary`](/research-agent-skills/skills/perspective-and-commentary)
 - [Write a research paper with AI](/research-agent-skills/guides/write-a-research-paper)
 
 ## Full playbook

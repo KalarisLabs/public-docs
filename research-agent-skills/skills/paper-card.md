@@ -40,7 +40,7 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 - [`citation-verification`](/research-agent-skills/skills/citation-verification)
 - [`literature-review`](/research-agent-skills/skills/literature-review)
 - [`paper-corpus-rag`](/research-agent-skills/skills/paper-corpus-rag)
-- [`scholar-evaluation`](/research-agent-skills/skills/scholar-evaluation)
+- [`peer-review`](/research-agent-skills/skills/peer-review)
 - [`systematic-review-prisma`](/research-agent-skills/skills/systematic-review-prisma)
 - [Write a research paper with AI](/research-agent-skills/guides/write-a-research-paper)
 

@@ -12,7 +12,7 @@ keywords: ["image generation", "illustrations", "figures", "visual assets", "AI 
 
 ## When to use it
 
-Generate or edit images with AI models through the OpenRouter Image API (Gemini, Seedream, Recraft, GPT-Image, Riverflow). Use for photos, illustrations, artwork, concept art, visual assets, logos, and image editing or compositing from reference images. For flowcharts, circuits, pathways, and other technical diagrams, use the scientific-schematics skill instead.
+Generate or edit images with AI models through the OpenRouter Image API (Gemini, Seedream, Recraft, GPT-Image, Riverflow). Use for photos, illustrations, artwork, concept art, visual assets, logos, and image editing or compositing from reference images. For flowcharts, circuits, pathways, and other technical diagrams, use the scientific-schematics skill instead. Also covers the former infographics skill (scripted infographics with Nano Banana Pro, optional research and quality review) and stable-diffusion-image-generation (local Diffusers: SD 1.5, SDXL, SD 3, Flux, inpainting, ControlNet, LoRA).
 
 ## Example requests
 
@@ -40,7 +40,6 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 - [`latex-posters`](/research-agent-skills/skills/latex-posters)
 - [`scientific-schematics`](/research-agent-skills/skills/scientific-schematics)
 - [`scientific-slides`](/research-agent-skills/skills/scientific-slides)
-- [`infographics`](/research-agent-skills/skills/infographics)
 - [`segment-anything-model`](/research-agent-skills/skills/segment-anything-model)
 
 ## Full playbook

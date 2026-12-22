@@ -37,9 +37,6 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 ## Related
 
 - [`knowledge-distillation`](/research-agent-skills/skills/knowledge-distillation)
-- [`model-pruning`](/research-agent-skills/skills/model-pruning)
-- [`phoenix-observability`](/research-agent-skills/skills/phoenix-observability)
-- [`rwkv-architecture`](/research-agent-skills/skills/rwkv-architecture)
 - [Skills for AI research](/research-agent-skills/fields/artificial-intelligence)
 
 ## Full playbook

@@ -37,7 +37,6 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 ## Related
 
 - [`clinical-reports`](/research-agent-skills/skills/clinical-reports)
-- [`treatment-plans`](/research-agent-skills/skills/treatment-plans)
 - [`pathml`](/research-agent-skills/skills/pathml)
 - [Skills for medicine and clinical research](/research-agent-skills/fields/medicine)
 

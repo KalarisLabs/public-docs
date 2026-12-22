@@ -12,7 +12,7 @@ keywords: ["presentations", "slides", "conference talks", "thesis defense", "aca
 
 ## When to use it
 
-Build slide decks and presentations for research talks. Use this for making PowerPoint slides, conference presentations, seminar talks, research presentations, thesis defense slides, or any scientific talk. Provides slide structure, design templates, timing guidance, and visual validation. Works with PowerPoint and LaTeX Beamer.
+Build slide decks and presentations for research talks. Use this for making PowerPoint slides, conference presentations, seminar talks, research presentations, thesis defense slides, or any scientific talk. Provides slide structure, design templates, timing guidance, and visual validation. Works with PowerPoint and LaTeX Beamer. Also covers the former presenting-conference-talks skill: Beamer and PPTX conference talks from a compiled paper with speaker notes and talk script (ML and systems conferences).
 
 ## Example requests
 
@@ -39,10 +39,8 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 - [`abstract-and-title`](/research-agent-skills/skills/abstract-and-title)
 - [`autoskill`](/research-agent-skills/skills/autoskill)
 - [`generate-image`](/research-agent-skills/skills/generate-image)
-- [`histolab`](/research-agent-skills/skills/histolab)
-- [`pptx-posters`](/research-agent-skills/skills/pptx-posters)
-- [`presenting-conference-talks`](/research-agent-skills/skills/presenting-conference-talks)
 - [`latex-posters`](/research-agent-skills/skills/latex-posters)
+- [`pptx-posters`](/research-agent-skills/skills/pptx-posters)
 
 ## Full playbook
 

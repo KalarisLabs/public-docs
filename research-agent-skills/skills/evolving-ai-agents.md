@@ -36,7 +36,7 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 
 ## Related
 
-- [`autogpt-agents`](/research-agent-skills/skills/autogpt-agents)
+- [`llm-app-frameworks`](/research-agent-skills/skills/llm-app-frameworks)
 - [`research-skill-creator`](/research-agent-skills/skills/research-skill-creator)
 - [Skills for AI research](/research-agent-skills/fields/artificial-intelligence)
 

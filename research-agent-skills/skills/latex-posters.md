@@ -39,9 +39,8 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 - [`academic-plotting`](/research-agent-skills/skills/academic-plotting)
 - [`generate-image`](/research-agent-skills/skills/generate-image)
 - [`pptx-posters`](/research-agent-skills/skills/pptx-posters)
-- [`presenting-conference-talks`](/research-agent-skills/skills/presenting-conference-talks)
-- [`venue-templates`](/research-agent-skills/skills/venue-templates)
 - [`scientific-slides`](/research-agent-skills/skills/scientific-slides)
+- [`venue-templates`](/research-agent-skills/skills/venue-templates)
 
 ## Full playbook
 

@@ -35,7 +35,6 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 ## Related
 
 - [`cover-letter-to-editor`](/research-agent-skills/skills/cover-letter-to-editor)
-- [`creative-thinking-for-research`](/research-agent-skills/skills/creative-thinking-for-research)
 - [`hugging-science`](/research-agent-skills/skills/hugging-science)
 - [`abstract-and-title`](/research-agent-skills/skills/abstract-and-title)
 - [`rebuttal-and-response-to-reviewers`](/research-agent-skills/skills/rebuttal-and-response-to-reviewers)

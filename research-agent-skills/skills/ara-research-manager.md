@@ -38,7 +38,6 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 
 - [`ara-compiler`](/research-agent-skills/skills/ara-compiler)
 - [`ara-rigor-reviewer`](/research-agent-skills/skills/ara-rigor-reviewer)
-- [`treatment-plans`](/research-agent-skills/skills/treatment-plans)
 
 ## Full playbook
 

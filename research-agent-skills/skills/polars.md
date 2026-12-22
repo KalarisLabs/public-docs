@@ -36,6 +36,7 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 
 ## Related
 
+- [`nnsight-remote-interpretability`](/research-agent-skills/skills/nnsight-remote-interpretability)
 - [`ray-data`](/research-agent-skills/skills/ray-data)
 - [Skills for machine learning research](/research-agent-skills/fields/machine-learning)
 

@@ -1,18 +1,18 @@
 ---
 title: "ml-paper-writing — AI agent skill for research writing"
-description: "Write publication-ready ML/AI papers for NeurIPS, ICML, ICLR, ACL, AAAI, COLM."
-keywords: ["Academic Writing", "NeurIPS", "ICML", "ICLR", "ACL", "AAAI", "COLM", "LaTeX", "Paper Writing", "Citations", "Research"]
+description: "Help authors plan, draft and check machine-learning papers for NeurIPS, ICML, ICLR, ACL/ARR and AAAI."
+keywords: ["ML papers", "NeurIPS", "ICML", "ICLR", "ACL", "ARR", "AAAI", "LaTeX", "checklist", "citations", "narrative"]
 ---
 
 # `ml-paper-writing`
 
-**Category:** [research-writing](/research-agent-skills/skills#research-writing) · **License:** MIT · **Version:** 1.2.0
+**Category:** [research-writing](/research-agent-skills/skills#research-writing) · **License:** MIT · **Version:** 2.0
 
-**Tags:** Academic Writing, NeurIPS, ICML, ICLR, ACL, AAAI, COLM, LaTeX, Paper Writing, Citations, Research
+**Tags:** ML papers, NeurIPS, ICML, ICLR, ACL, ARR, AAAI, LaTeX, checklist, citations, narrative
 
 ## When to use it
 
-Write publication-ready ML/AI papers for NeurIPS, ICML, ICLR, ACL, AAAI, COLM. Use when drafting papers from research repos, structuring arguments, verifying citations, or preparing camera-ready submissions. For systems venues (OSDI, NSDI, ASPLOS, SOSP), use systems-paper-writing instead.
+Help authors plan, draft and check machine-learning papers for NeurIPS, ICML, ICLR, ACL/ARR and AAAI. Every section is built from the authors' own results and verified citations, with venue limits read from references/facts.yaml and checked against the current call. Use when the user says "NeurIPS paper", "ICML submission", "ICLR paper", "ACL ARR paper", "AAAI paper", "ML paper abstract", "paper checklist", "camera-ready for an ML conference", or "convert my paper to another venue". Not for systems venues; use systems-paper-writing instead. Not for HCI; use hci-paper-writing. Not for position-track opinion pieces; use perspective-and-commentary.
 
 ## Example requests
 
@@ -39,11 +39,11 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 - [`abstract-and-title`](/research-agent-skills/skills/abstract-and-title)
 - [`academic-plotting`](/research-agent-skills/skills/academic-plotting)
 - [`acm-sigconf`](/research-agent-skills/skills/acm-sigconf)
-- [`arxiv-submission`](/research-agent-skills/skills/arxiv-submission)
-- [`rebuttal-and-response-to-reviewers`](/research-agent-skills/skills/rebuttal-and-response-to-reviewers)
-- [`reproducibility-statement`](/research-agent-skills/skills/reproducibility-statement)
-- [`systems-paper-writing`](/research-agent-skills/skills/systems-paper-writing)
-- [`unslop-academic-writing`](/research-agent-skills/skills/unslop-academic-writing)
+- [`data-and-software-papers`](/research-agent-skills/skills/data-and-software-papers)
+- [`hci-paper-writing`](/research-agent-skills/skills/hci-paper-writing)
+- [`citation-verification`](/research-agent-skills/skills/citation-verification)
+- [`paper-lookup`](/research-agent-skills/skills/paper-lookup)
+- [`perspective-and-commentary`](/research-agent-skills/skills/perspective-and-commentary)
 - [Write a research paper with AI](/research-agent-skills/guides/write-a-research-paper)
 
 ## Full playbook

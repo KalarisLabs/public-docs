@@ -12,7 +12,7 @@ keywords: ["peer review", "manuscript review", "reporting guidelines", "academic
 
 ## When to use it
 
-Prepare evidence-bounded, constructive peer-review drafts and structured manuscript assessments. Use for authorized review of scientific manuscripts, protocols, preprints, or research proposals; reporting-guideline selection; claim–evidence checks; methods, statistics, reproducibility, ethics, figure/table, and citation critique; or revision-response planning.
+Prepare evidence-bounded, constructive peer-review drafts and structured manuscript assessments. Use for authorized review of scientific manuscripts, protocols, preprints, or research proposals; reporting-guideline selection; claim–evidence checks; methods, statistics, reproducibility, ethics, figure/table, and citation critique; or revision-response planning. Also covers the former scholar-evaluation skill: qualitative developmental review of scholarly works and low-stakes rubric audits (never for ranking people).
 
 ## Example requests
 
@@ -36,14 +36,14 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 
 ## Related
 
+- [`hci-paper-writing`](/research-agent-skills/skills/hci-paper-writing)
+- [`paper-card`](/research-agent-skills/skills/paper-card)
 - [`cell-press`](/research-agent-skills/skills/cell-press)
 - [`citation-verification`](/research-agent-skills/skills/citation-verification)
 - [`reproducibility-statement`](/research-agent-skills/skills/reproducibility-statement)
 - [`scientific-writing`](/research-agent-skills/skills/scientific-writing)
 - [`rebuttal-and-response-to-reviewers`](/research-agent-skills/skills/rebuttal-and-response-to-reviewers)
-- [`scientific-brainstorming`](/research-agent-skills/skills/scientific-brainstorming)
-- [`scientific-critical-thinking`](/research-agent-skills/skills/scientific-critical-thinking)
-- [`systematic-review-prisma`](/research-agent-skills/skills/systematic-review-prisma)
+- [`research-grants`](/research-agent-skills/skills/research-grants)
 - [Write a research paper with AI](/research-agent-skills/guides/write-a-research-paper)
 
 ## Full playbook

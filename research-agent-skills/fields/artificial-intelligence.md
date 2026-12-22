@@ -11,7 +11,7 @@ For agent and language-model studies, define the behavior you want to measure be
 |---|---|---|
 | Compare model or agent behavior | [`evaluating-llms-harness`](/research-agent-skills/skills/evaluating-llms-harness) | Define cases, metrics and human review criteria |
 | Inspect model mechanisms | [`transformer-lens-interpretability`](/research-agent-skills/skills/transformer-lens-interpretability) | State a hypothesis and select an interpretable model |
-| Assess adversarial inputs | [`prompt-guard`](/research-agent-skills/skills/prompt-guard) | Include benign and attack examples, plus false positive checks |
+| Assess adversarial inputs | [`llm-guardrails`](/research-agent-skills/skills/llm-guardrails) | Include benign and attack examples, plus false positive checks |
 | Report an AI study | [`ml-paper-writing`](/research-agent-skills/skills/ml-paper-writing) | Provide methods, ablations and uncertainty estimates |
 
 ```bash

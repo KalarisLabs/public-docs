@@ -36,9 +36,9 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 
 ## Related
 
-- [`slime-rl-training`](/research-agent-skills/skills/slime-rl-training)
 - [`sparse-autoencoder-training`](/research-agent-skills/skills/sparse-autoencoder-training)
 - [`transformer-lens-interpretability`](/research-agent-skills/skills/transformer-lens-interpretability)
+- [`polars`](/research-agent-skills/skills/polars)
 - [Skills for machine learning research](/research-agent-skills/fields/machine-learning)
 
 ## Full playbook

@@ -12,7 +12,7 @@ keywords: ["Inference Serving", "Llama.cpp", "CPU Inference", "Apple Silicon", "
 
 ## When to use it
 
-Runs LLM inference on CPU, Apple Silicon, and consumer GPUs without NVIDIA hardware. Use for edge deployment, M1/M2/M3 Macs, AMD/Intel GPUs, or when CUDA is unavailable. Supports GGUF quantization (1.5-8 bit) for reduced memory and 4-10× speedup vs PyTorch on CPU.
+Runs LLM inference on CPU, Apple Silicon, and consumer GPUs without NVIDIA hardware. Use for edge deployment, M1/M2/M3 Macs, AMD/Intel GPUs, or when CUDA is unavailable. Supports GGUF quantization (1.5-8 bit) for reduced memory and 4-10× speedup vs PyTorch on CPU. Also covers the former gguf-quantization skill: GGUF conversion and 2-8 bit quantization types, convert/quantize workflows, llama-cpp-python usage.
 
 ## Example requests
 
@@ -36,10 +36,9 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 
 ## Related
 
-- [`gguf-quantization`](/research-agent-skills/skills/gguf-quantization)
-- [`tensorrt-llm`](/research-agent-skills/skills/tensorrt-llm)
+- [`llm-compression`](/research-agent-skills/skills/llm-compression)
+- [`llm-serving`](/research-agent-skills/skills/llm-serving)
 - [`optimizing-attention-flash`](/research-agent-skills/skills/optimizing-attention-flash)
-- [`sglang`](/research-agent-skills/skills/sglang)
 - [Skills for machine learning research](/research-agent-skills/fields/machine-learning)
 
 ## Full playbook

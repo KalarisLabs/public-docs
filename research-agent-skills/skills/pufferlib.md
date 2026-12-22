@@ -36,8 +36,6 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 
 ## Related
 
-- [`evaluating-cosmos-policy`](/research-agent-skills/skills/evaluating-cosmos-policy)
-- [`fine-tuning-serving-openpi`](/research-agent-skills/skills/fine-tuning-serving-openpi)
 - [`stable-baselines3`](/research-agent-skills/skills/stable-baselines3)
 - [Skills for machine learning research](/research-agent-skills/fields/machine-learning)
 

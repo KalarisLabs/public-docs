@@ -38,7 +38,6 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 
 - [`huggingface-accelerate`](/research-agent-skills/skills/huggingface-accelerate)
 - [`optimizing-attention-flash`](/research-agent-skills/skills/optimizing-attention-flash)
-- [`ray-data`](/research-agent-skills/skills/ray-data)
 - [Skills for machine learning research](/research-agent-skills/fields/machine-learning)
 
 ## Full playbook

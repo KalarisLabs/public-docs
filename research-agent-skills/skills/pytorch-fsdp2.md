@@ -36,8 +36,8 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 
 ## Related
 
-- [`distributed-llm-pretraining-torchtitan`](/research-agent-skills/skills/distributed-llm-pretraining-torchtitan)
 - [`huggingface-accelerate`](/research-agent-skills/skills/huggingface-accelerate)
+- [`llm-pretraining-at-scale`](/research-agent-skills/skills/llm-pretraining-at-scale)
 - [Skills for machine learning research](/research-agent-skills/fields/machine-learning)
 
 ## Full playbook

@@ -37,7 +37,6 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 ## Related
 
 - [`evaluating-llms-harness`](/research-agent-skills/skills/evaluating-llms-harness)
-- [`nemo-evaluator-sdk`](/research-agent-skills/skills/nemo-evaluator-sdk)
 - [Skills for machine learning research](/research-agent-skills/fields/machine-learning)
 
 ## Full playbook

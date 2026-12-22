@@ -36,7 +36,11 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 
 ## Related
 
-- [`scientific-brainstorming`](/research-agent-skills/skills/scientific-brainstorming)
+- [`bayesian-workflow-stan`](/research-agent-skills/skills/bayesian-workflow-stan)
+- [`experiment-tracking`](/research-agent-skills/skills/experiment-tracking)
+- [`meta-analysis`](/research-agent-skills/skills/meta-analysis)
+- [`mixed-effects-models`](/research-agent-skills/skills/mixed-effects-models)
+- [`research-grants`](/research-agent-skills/skills/research-grants)
 - [`statistical-analysis`](/research-agent-skills/skills/statistical-analysis)
 - [`uncertainty-and-units`](/research-agent-skills/skills/uncertainty-and-units)
 

@@ -38,9 +38,9 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 
 - [`alphagenome`](/research-agent-skills/skills/alphagenome)
 - [`folklore-variant-evidence`](/research-agent-skills/skills/folklore-variant-evidence)
-- [`geniml`](/research-agent-skills/skills/geniml)
 - [`polars-bio`](/research-agent-skills/skills/polars-bio)
 - [`gtars`](/research-agent-skills/skills/gtars)
+- [`pysam`](/research-agent-skills/skills/pysam)
 
 ## Full playbook
 

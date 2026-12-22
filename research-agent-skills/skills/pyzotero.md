@@ -37,7 +37,7 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 ## Related
 
 - [`citation-management`](/research-agent-skills/skills/citation-management)
-- [`literature-review`](/research-agent-skills/skills/literature-review)
+- [`protocolsio-integration`](/research-agent-skills/skills/protocolsio-integration)
 - [`reference-manager-interop`](/research-agent-skills/skills/reference-manager-interop)
 - [Write a research paper with AI](/research-agent-skills/guides/write-a-research-paper)
 

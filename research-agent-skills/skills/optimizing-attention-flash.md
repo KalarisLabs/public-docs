@@ -36,11 +36,9 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 
 ## Related
 
-- [`mamba-architecture`](/research-agent-skills/skills/mamba-architecture)
 - [`nanogpt`](/research-agent-skills/skills/nanogpt)
 - [`llama-cpp`](/research-agent-skills/skills/llama-cpp)
-- [`rwkv-architecture`](/research-agent-skills/skills/rwkv-architecture)
-- [`tensorrt-llm`](/research-agent-skills/skills/tensorrt-llm)
+- [`long-context`](/research-agent-skills/skills/long-context)
 - [Skills for machine learning research](/research-agent-skills/fields/machine-learning)
 
 ## Full playbook
