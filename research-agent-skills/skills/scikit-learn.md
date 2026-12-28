@@ -40,6 +40,7 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 - [`arboreto`](/research-agent-skills/skills/arboreto)
 - [`datamol`](/research-agent-skills/skills/datamol)
 - [`experiment-tracking`](/research-agent-skills/skills/experiment-tracking)
+- [`shap`](/research-agent-skills/skills/shap)
 - [`timesfm-forecasting`](/research-agent-skills/skills/timesfm-forecasting)
 - [Skills for machine learning research](/research-agent-skills/fields/machine-learning)
 
