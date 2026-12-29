@@ -36,8 +36,8 @@ In Claude Code you can also add the marketplace with `/plugin marketplace add Ka
 
 ## Related
 
-- [`sentence-transformers`](/research-agent-skills/skills/sentence-transformers)
 - [`paper-corpus-rag`](/research-agent-skills/skills/paper-corpus-rag)
+- [`sentence-transformers`](/research-agent-skills/skills/sentence-transformers)
 
 ## Full playbook
 

@@ -642,6 +642,326 @@
     {
       "source": "/research-agent-skills/reference/contributing",
       "destination": "/research-agent-skills/reference/how-to-contribute"
+    },
+    {
+      "source": "/research-agent-skills/skills/audiocraft-audio-generation",
+      "destination": "/research-agent-skills/skills"
+    },
+    {
+      "source": "/research-agent-skills/skills/autogpt-agents",
+      "destination": "/research-agent-skills/skills"
+    },
+    {
+      "source": "/research-agent-skills/skills/awq-quantization",
+      "destination": "/research-agent-skills/skills/llm-compression"
+    },
+    {
+      "source": "/research-agent-skills/skills/axolotl",
+      "destination": "/research-agent-skills/skills/llm-finetuning-frontends"
+    },
+    {
+      "source": "/research-agent-skills/skills/blip-2-vision-language",
+      "destination": "/research-agent-skills/skills/vision-language-models"
+    },
+    {
+      "source": "/research-agent-skills/skills/brainstorming-research-ideas",
+      "destination": "/research-agent-skills/skills/research-ideation"
+    },
+    {
+      "source": "/research-agent-skills/skills/chroma",
+      "destination": "/research-agent-skills/skills/vector-search"
+    },
+    {
+      "source": "/research-agent-skills/skills/clip",
+      "destination": "/research-agent-skills/skills/vision-language-models"
+    },
+    {
+      "source": "/research-agent-skills/skills/consciousness-council",
+      "destination": "/research-agent-skills/skills/research-ideation"
+    },
+    {
+      "source": "/research-agent-skills/skills/creative-thinking-for-research",
+      "destination": "/research-agent-skills/skills/research-ideation"
+    },
+    {
+      "source": "/research-agent-skills/skills/crewai-multi-agent",
+      "destination": "/research-agent-skills/skills/llm-app-frameworks"
+    },
+    {
+      "source": "/research-agent-skills/skills/dhdna-profiler",
+      "destination": "/research-agent-skills/skills"
+    },
+    {
+      "source": "/research-agent-skills/skills/distributed-llm-pretraining-torchtitan",
+      "destination": "/research-agent-skills/skills/llm-pretraining-at-scale"
+    },
+    {
+      "source": "/research-agent-skills/skills/evaluating-cosmos-policy",
+      "destination": "/research-agent-skills/skills/robot-vla-policies"
+    },
+    {
+      "source": "/research-agent-skills/skills/exa-search",
+      "destination": "/research-agent-skills/skills/web-research-apis"
+    },
+    {
+      "source": "/research-agent-skills/skills/experiment-tracking-swanlab",
+      "destination": "/research-agent-skills/skills/experiment-tracking"
+    },
+    {
+      "source": "/research-agent-skills/skills/faiss",
+      "destination": "/research-agent-skills/skills/vector-search"
+    },
+    {
+      "source": "/research-agent-skills/skills/fictiv",
+      "destination": "/research-agent-skills/skills/lab-hardware-cad"
+    },
+    {
+      "source": "/research-agent-skills/skills/fine-tuning-openvla-oft",
+      "destination": "/research-agent-skills/skills/robot-vla-policies"
+    },
+    {
+      "source": "/research-agent-skills/skills/fine-tuning-serving-openpi",
+      "destination": "/research-agent-skills/skills/robot-vla-policies"
+    },
+    {
+      "source": "/research-agent-skills/skills/geniml",
+      "destination": "/research-agent-skills/skills/gtars"
+    },
+    {
+      "source": "/research-agent-skills/skills/geopandas",
+      "destination": "/research-agent-skills/skills/geomaster"
+    },
+    {
+      "source": "/research-agent-skills/skills/gguf-quantization",
+      "destination": "/research-agent-skills/skills/llama-cpp"
+    },
+    {
+      "source": "/research-agent-skills/skills/gptq",
+      "destination": "/research-agent-skills/skills/llm-compression"
+    },
+    {
+      "source": "/research-agent-skills/skills/grpo-rl-training",
+      "destination": "/research-agent-skills/skills/fine-tuning-with-trl"
+    },
+    {
+      "source": "/research-agent-skills/skills/guidance",
+      "destination": "/research-agent-skills/skills/structured-llm-output"
+    },
+    {
+      "source": "/research-agent-skills/skills/hqq-quantization",
+      "destination": "/research-agent-skills/skills/llm-compression"
+    },
+    {
+      "source": "/research-agent-skills/skills/huggingface-tokenizers",
+      "destination": "/research-agent-skills/skills/tokenizers"
+    },
+    {
+      "source": "/research-agent-skills/skills/hypogenic",
+      "destination": "/research-agent-skills/skills/hypothesis-generation"
+    },
+    {
+      "source": "/research-agent-skills/skills/implementing-llms-litgpt",
+      "destination": "/research-agent-skills/skills/llm-finetuning-frontends"
+    },
+    {
+      "source": "/research-agent-skills/skills/infographics",
+      "destination": "/research-agent-skills/skills/generate-image"
+    },
+    {
+      "source": "/research-agent-skills/skills/instructor",
+      "destination": "/research-agent-skills/skills/structured-llm-output"
+    },
+    {
+      "source": "/research-agent-skills/skills/lambda-labs-gpu-cloud",
+      "destination": "/research-agent-skills/skills/cloud-gpu-orchestration"
+    },
+    {
+      "source": "/research-agent-skills/skills/langchain",
+      "destination": "/research-agent-skills/skills/llm-app-frameworks"
+    },
+    {
+      "source": "/research-agent-skills/skills/langsmith-observability",
+      "destination": "/research-agent-skills/skills/llm-observability"
+    },
+    {
+      "source": "/research-agent-skills/skills/liteparse",
+      "destination": "/research-agent-skills/skills/document-to-text"
+    },
+    {
+      "source": "/research-agent-skills/skills/llama-factory",
+      "destination": "/research-agent-skills/skills/llm-finetuning-frontends"
+    },
+    {
+      "source": "/research-agent-skills/skills/llamaguard",
+      "destination": "/research-agent-skills/skills/llm-guardrails"
+    },
+    {
+      "source": "/research-agent-skills/skills/llamaindex",
+      "destination": "/research-agent-skills/skills/llm-app-frameworks"
+    },
+    {
+      "source": "/research-agent-skills/skills/llava",
+      "destination": "/research-agent-skills/skills/vision-language-models"
+    },
+    {
+      "source": "/research-agent-skills/skills/mamba-architecture",
+      "destination": "/research-agent-skills/skills/efficient-sequence-architectures"
+    },
+    {
+      "source": "/research-agent-skills/skills/market-research-reports",
+      "destination": "/research-agent-skills/skills"
+    },
+    {
+      "source": "/research-agent-skills/skills/markitdown",
+      "destination": "/research-agent-skills/skills/document-to-text"
+    },
+    {
+      "source": "/research-agent-skills/skills/miles-rl-training",
+      "destination": "/research-agent-skills/skills/llm-rl-frameworks"
+    },
+    {
+      "source": "/research-agent-skills/skills/mlflow",
+      "destination": "/research-agent-skills/skills/experiment-tracking"
+    },
+    {
+      "source": "/research-agent-skills/skills/modal-serverless-gpu",
+      "destination": "/research-agent-skills/skills/modal"
+    },
+    {
+      "source": "/research-agent-skills/skills/model-pruning",
+      "destination": "/research-agent-skills/skills/llm-compression"
+    },
+    {
+      "source": "/research-agent-skills/skills/nemo-evaluator-sdk",
+      "destination": "/research-agent-skills/skills/evaluating-llms-harness"
+    },
+    {
+      "source": "/research-agent-skills/skills/nemo-guardrails",
+      "destination": "/research-agent-skills/skills/llm-guardrails"
+    },
+    {
+      "source": "/research-agent-skills/skills/openrlhf-training",
+      "destination": "/research-agent-skills/skills/llm-rl-frameworks"
+    },
+    {
+      "source": "/research-agent-skills/skills/outlines",
+      "destination": "/research-agent-skills/skills/structured-llm-output"
+    },
+    {
+      "source": "/research-agent-skills/skills/paperzilla",
+      "destination": "/research-agent-skills/skills"
+    },
+    {
+      "source": "/research-agent-skills/skills/parallel-web",
+      "destination": "/research-agent-skills/skills/web-research-apis"
+    },
+    {
+      "source": "/research-agent-skills/skills/phoenix-observability",
+      "destination": "/research-agent-skills/skills/llm-observability"
+    },
+    {
+      "source": "/research-agent-skills/skills/pi-agent",
+      "destination": "/research-agent-skills/skills"
+    },
+    {
+      "source": "/research-agent-skills/skills/pinecone",
+      "destination": "/research-agent-skills/skills/vector-search"
+    },
+    {
+      "source": "/research-agent-skills/skills/presenting-conference-talks",
+      "destination": "/research-agent-skills/skills/scientific-slides"
+    },
+    {
+      "source": "/research-agent-skills/skills/prompt-guard",
+      "destination": "/research-agent-skills/skills/llm-guardrails"
+    },
+    {
+      "source": "/research-agent-skills/skills/pytorch-lightning-distributed",
+      "destination": "/research-agent-skills/skills/pytorch-lightning"
+    },
+    {
+      "source": "/research-agent-skills/skills/qdrant-vector-search",
+      "destination": "/research-agent-skills/skills/vector-search"
+    },
+    {
+      "source": "/research-agent-skills/skills/quantizing-models-bitsandbytes",
+      "destination": "/research-agent-skills/skills/llm-compression"
+    },
+    {
+      "source": "/research-agent-skills/skills/rwkv-architecture",
+      "destination": "/research-agent-skills/skills/efficient-sequence-architectures"
+    },
+    {
+      "source": "/research-agent-skills/skills/scholar-evaluation",
+      "destination": "/research-agent-skills/skills/peer-review"
+    },
+    {
+      "source": "/research-agent-skills/skills/scientific-brainstorming",
+      "destination": "/research-agent-skills/skills/research-ideation"
+    },
+    {
+      "source": "/research-agent-skills/skills/sentencepiece",
+      "destination": "/research-agent-skills/skills/tokenizers"
+    },
+    {
+      "source": "/research-agent-skills/skills/serving-llms-vllm",
+      "destination": "/research-agent-skills/skills/llm-serving"
+    },
+    {
+      "source": "/research-agent-skills/skills/sglang",
+      "destination": "/research-agent-skills/skills/llm-serving"
+    },
+    {
+      "source": "/research-agent-skills/skills/simpo-training",
+      "destination": "/research-agent-skills/skills/fine-tuning-with-trl"
+    },
+    {
+      "source": "/research-agent-skills/skills/skypilot-multi-cloud-orchestration",
+      "destination": "/research-agent-skills/skills/cloud-gpu-orchestration"
+    },
+    {
+      "source": "/research-agent-skills/skills/slime-rl-training",
+      "destination": "/research-agent-skills/skills/llm-rl-frameworks"
+    },
+    {
+      "source": "/research-agent-skills/skills/stable-diffusion-image-generation",
+      "destination": "/research-agent-skills/skills/generate-image"
+    },
+    {
+      "source": "/research-agent-skills/skills/tensorboard",
+      "destination": "/research-agent-skills/skills/experiment-tracking"
+    },
+    {
+      "source": "/research-agent-skills/skills/tensorrt-llm",
+      "destination": "/research-agent-skills/skills/llm-serving"
+    },
+    {
+      "source": "/research-agent-skills/skills/torchforge-rl-training",
+      "destination": "/research-agent-skills/skills/llm-rl-frameworks"
+    },
+    {
+      "source": "/research-agent-skills/skills/training-llms-megatron",
+      "destination": "/research-agent-skills/skills/llm-pretraining-at-scale"
+    },
+    {
+      "source": "/research-agent-skills/skills/treatment-plans",
+      "destination": "/research-agent-skills/skills/clinical-reports"
+    },
+    {
+      "source": "/research-agent-skills/skills/unsloth",
+      "destination": "/research-agent-skills/skills/llm-finetuning-frontends"
+    },
+    {
+      "source": "/research-agent-skills/skills/vaex",
+      "destination": "/research-agent-skills/skills"
+    },
+    {
+      "source": "/research-agent-skills/skills/verl-rl-training",
+      "destination": "/research-agent-skills/skills/llm-rl-frameworks"
+    },
+    {
+      "source": "/research-agent-skills/skills/weights-and-biases",
+      "destination": "/research-agent-skills/skills/experiment-tracking"
     }
   ]
 }
