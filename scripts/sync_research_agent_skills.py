@@ -57,7 +57,12 @@ def prefix_navigation(value: object) -> object:
 def merge_redirects(hub_redirects: list[dict], source_redirects: list[dict]) -> list[dict]:
     """Replace the hub's former-skill redirects with the source's, prefixed; keep every other hub redirect."""
     prefix = f"/{PRODUCT}"
-    kept = [item for item in hub_redirects if not item["source"].startswith(f"{prefix}/skills/")]
+    synced = {prefix + item["source"] for item in source_redirects}
+    kept = [
+        item
+        for item in hub_redirects
+        if item["source"] not in synced and not item["source"].startswith(f"{prefix}/skills/")
+    ]
     # The hub's own /skills/:slug* rule forwards unprefixed links here, so prefixed sources cover both.
     # A destination on another site stays as it is.
     return kept + [
