@@ -67,7 +67,7 @@ npx @security.kalarislabs/skill-doctor scan-all .
 
 | Product | What it does | Connect it |
 |---|---|---|
-| [Research Agent Skills](/research-agent-skills) | 280+ open-source agent skills for literature reviews, data analysis, paper writing and citation verification | `npx skills add KalarisLabs/research-agent-skills` |
+| [Research Agent Skills](/research-agent-skills) | 250 open-source agent skills for literature reviews, data analysis, paper writing and citation verification | `npx skills add KalarisLabs/research-agent-skills` |
 | [Kuchi](/kuchi) | Library of product-launch videos, measured frame by frame, that agents use as remake templates | MCP: `https://kuchi.kalarislabs.com/mcp` |
 | [Skill Doctor](/skill-doctor) | Deterministic security scanner for agent skill files, tools and MCP servers | `npx -y @security.kalarislabs/skill-doctor mcp` |
 | [AMARA](/amara) | Serverless, end-to-end encrypted mesh that lets agents and robots call each other's tools over Wi-Fi or Bluetooth | `amara setup claude-code --write` |
