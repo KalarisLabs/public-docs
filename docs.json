@@ -212,6 +212,7 @@
               "research-agent-skills/reference/cli",
               "research-agent-skills/reference/architecture",
               "research-agent-skills/reference/benchmarks",
+              "research-agent-skills/reference/evals",
               "research-agent-skills/reference/security",
               "research-agent-skills/reference/assurance-case",
               "research-agent-skills/reference/how-to-contribute",
