@@ -54,6 +54,27 @@ def prefix_navigation(value: object) -> object:
     return value
 
 
+def merge_redirects(hub_redirects: list[dict], source_redirects: list[dict]) -> list[dict]:
+    """Replace the hub's former-skill redirects with the source's, prefixed; keep every other hub redirect."""
+    prefix = f"/{PRODUCT}"
+    synced = {prefix + item["source"] for item in source_redirects}
+    kept = [
+        item
+        for item in hub_redirects
+        if item["source"] not in synced and not item["source"].startswith(f"{prefix}/skills/")
+    ]
+    # The hub's own /skills/:slug* rule forwards unprefixed links here, so prefixed sources cover both.
+    # A destination on another site stays as it is.
+    return kept + [
+        {
+            **item,
+            "source": prefix + item["source"],
+            "destination": prefix + item["destination"] if item["destination"].startswith("/") else item["destination"],
+        }
+        for item in source_redirects
+    ]
+
+
 def validate_site(hub: Path, destination: Path, hub_config: dict) -> None:
     """Check local page targets that Mintlify's product-aware CLI check misses."""
     missing = []
@@ -90,6 +111,11 @@ def validate_site(hub: Path, destination: Path, hub_config: dict) -> None:
                 walk_navigation(item)
 
     walk_navigation(hub_config["navigation"])
+    for item in hub_config.get("redirects", []):
+        if item["source"].startswith(f"/{PRODUCT}/skills/") and item["destination"].startswith("/") and not exists(
+            item["destination"]
+        ):
+            missing.append(f"redirect {item['source']} -> {item['destination']}")
     if missing:
         raise ValueError("Broken documentation paths:\n" + "\n".join(missing[:30]))
 
@@ -137,6 +163,7 @@ def sync(source: Path, hub: Path) -> None:
     for key in ("groups", "tabs", "pages", "anchors", "dropdowns"):
         product.pop(key, None)
     product.update(source_navigation)
+    hub_config["redirects"] = merge_redirects(hub_config.get("redirects", []), source_config.get("redirects", []))
     config_path.write_text(json.dumps(hub_config, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     validate_site(hub, destination, hub_config)
 
