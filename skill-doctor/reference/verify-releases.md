@@ -1,7 +1,7 @@
 ---
 title: "Verify Skill Doctor release binaries with Cosign and SHA-256"
 sidebarTitle: "Verify releases"
-description: "Check that a Skill Doctor binary came from the official release workflow: verify the Sigstore Cosign signature, the SHA-256 checksum, and inspect the CycloneDX SBOM."
+description: "Verify a Skill Doctor release: check the Sigstore Cosign signature on SHA256SUMS.txt, confirm the SHA-256 digest, and inspect the CycloneDX SBOM."
 ---
 
 Release binaries are built in isolated CI, hashed into `SHA256SUMS.txt` and signed with keyless Sigstore

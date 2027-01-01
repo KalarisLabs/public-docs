@@ -1,7 +1,7 @@
 ---
 title: "Skill Doctor: security scanner for AI agent skills"
 sidebarTitle: "Overview"
-description: "Skill Doctor is a deterministic, offline-first security analyzer for AI agent skills, tools and MCP servers. Scan skill files for prompt injection, command injection and data exfiltration before your agent loads them."
+description: "Skill Doctor is an offline, deterministic scanner for AI agent skills. It reports prompt injection, hidden command execution and credential exfiltration."
 ---
 
 ![Skill Doctor security scanner for AI agent skill files](/skill-doctor/assets/banner.webp)

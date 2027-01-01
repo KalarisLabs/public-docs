@@ -1,7 +1,7 @@
 ---
 title: "Gate CI with Skill Doctor: GitHub Actions, GitLab and SARIF"
 sidebarTitle: "Use it in CI"
-description: "Fail builds that add risky AI agent skills. Run Skill Doctor in GitHub Actions or GitLab CI, set severity and coverage thresholds, and upload SARIF to code scanning."
+description: "Fail CI jobs that add risky agent skills. Run Skill Doctor in GitHub Actions or GitLab CI, set severity and coverage thresholds, and upload SARIF reports."
 ---
 
 In CI, Skill Doctor fails the job when it finds a problem at or above your severity threshold (exit code

@@ -1,7 +1,7 @@
 ---
 title: "Threat classes: what Skill Doctor detects"
 sidebarTitle: "Threat classes"
-description: "Reference for Skill Doctor's 11 threat classes, SD-01 to SD-11: prompt injection, command injection, data exfiltration, privilege escalation, supply-chain tampering and more."
+description: "Reference for Skill Doctor's 11 threat classes, SD-01 to SD-11: severity, an example and the detection layer for each, from prompt injection to SSRF."
 ---
 
 Every finding carries one of these IDs. The detection layer column shows which
